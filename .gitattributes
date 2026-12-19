@@ -1,0 +1,10 @@
+# 改行コードを自動で正規化する（リポジトリ内は LF）
+* text=auto
+
+# Visual Studio のソリューション/プロジェクトは CRLF で取り出す
+*.sln text eol=crlf
+*.vcxproj text eol=crlf
+*.vcxproj.filters text eol=crlf
+
+# バイナリ
+*.png binary

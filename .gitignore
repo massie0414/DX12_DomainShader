@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ipch
+
+# ビルド出力
+bin/
+obj/
+x64/
+Debug/
+Release/
+*.pdb
+*.ilk
+*.obj
+*.iobj
+*.ipdb
+*.cso
+*.tlog
+
+# 実行時に保存されるスクリーンショットとログ
+screenshot_*.png
+*.log

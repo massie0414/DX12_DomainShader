@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12514.329
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DX12_DomainShader", "DX12_DomainShader\DX12_DomainShader.vcxproj", "{3CC8C78E-4C7E-4E7A-AEC7-00C862852D14}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3CC8C78E-4C7E-4E7A-AEC7-00C862852D14}.Debug|x64.ActiveCfg = Debug|x64
+		{3CC8C78E-4C7E-4E7A-AEC7-00C862852D14}.Debug|x64.Build.0 = Debug|x64
+		{3CC8C78E-4C7E-4E7A-AEC7-00C862852D14}.Release|x64.ActiveCfg = Release|x64
+		{3CC8C78E-4C7E-4E7A-AEC7-00C862852D14}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8EFC48B1-7BEA-437A-BF35-92B83E88F6B9}
+	EndGlobalSection
+EndGlobal
